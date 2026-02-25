@@ -1,0 +1,510 @@
+body {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0 auto;
+    overflow-x: hidden; /* Исправлено значение overflow */
+}
+
+.container {
+    width: 100%;
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+/* Typography Helpers */
+.ibm-plex-sans-uniquifier {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.manrope-uniquifier {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    font-family: "IBM Plex Sans";
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #252525;
+}
+
+.header-select {
+    border: 0;
+    font-family: "Manrope";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #252525;
+    background: transparent;
+    cursor: pointer;
+}
+
+.nav-redirect-btn {
+    width: 203px;
+    height: 56px;
+    border-radius: 4px;
+    padding: 16px 32px;
+    gap: 10px;
+    background: #009661;
+    cursor: pointer;
+    border: 0;
+}
+
+.nav-redirect-btn-text {
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: right;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+/* Navigation & Page Title */
+.page-title {
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #252525;
+}
+
+.dashboard-nav {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 5px;
+    transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+    border-bottom: 3px solid #009661;
+}
+
+.nav-link {
+    font-family: "Manrope";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #252525;
+    text-decoration: none;
+}
+
+.nav-badge {
+    font-family: "Manrope";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #009661;
+}
+
+.nav-icon-settings {
+    width: 24px;
+    height: 24px;
+}
+
+/* Settings Section */
+.settings-section {
+    background: #8B959E0D;
+    padding-bottom: 150px;
+}
+
+.settings-main-title {
+    padding-top: 48px;
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    color: #252525;
+    margin: 0;
+}
+
+.settings-logout-link {
+    font-family: "Manrope";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #009661;
+    cursor: pointer;
+}
+
+/* Accordion */
+.accordion-group {
+    padding-top: 34px;
+    display: grid;
+    gap: 20px;
+}
+
+.accordion-item {
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.accordion-header {
+    padding: 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.accordion-title {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #252525;
+    margin: 0;
+}
+
+.accordion-separator {
+    width: 100%;
+    height: 1px;
+    opacity: 0.1;
+    background: #8B959E;
+}
+
+.accordion-inner-content {
+    padding: 24px 32px 32px 32px;
+}
+
+.accordion-description-text {
+    font-family: "Manrope";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #252525;
+}
+
+/* Forms */
+.form-grid {
+    padding-top: 26px;
+    display: flex;
+    gap: 186px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    padding-top: 6px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-label {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #858586;
+}
+
+.info-value {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #252525;
+}
+
+.field-caption {
+    font-family: "Manrope";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #009661;
+}
+
+.field-title {
+    font-family: "Manrope";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #8B959E;
+    margin: 8px 0;
+}
+
+.form-input-text {
+    width: 360px;
+    border: 2px solid #E9E9E9;
+    padding: 16px 20px;
+    outline: none;
+    font-family: "Manrope";
+}
+
+.form-input-text::placeholder {
+    font-weight: 500;
+    color: #252525;
+}
+
+.form-action-area {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-top: 24px;
+}
+
+.form-submit-btn {
+    border-radius: 4px;
+    padding: 16px 32px;
+    background-color: #009661;
+    border: 0;
+    cursor: pointer;
+}
+
+.form-submit-btn-text {
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.field-recovery-link {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #009661;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Editor */
+.text-editor-container {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border: 2px solid #E8E9E8;
+    overflow: hidden;
+}
+
+.editor-toolbar {
+    padding: 10px 15px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: #F9F9F9;
+}
+
+.editor-toolbar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: serif;
+    font-size: 18px;
+    color: #444;
+    padding: 4px 8px;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+
+.editor-toolbar button:hover { background: #efefef; }
+
+.editor-input-area {
+    min-height: 180px;
+    padding: 20px;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.editor-input-area:empty:before {
+    content: "Описание...";
+    font-family: "Manrope";
+    font-size: 14px;
+    color: #8B959E;
+}
+
+.editor-save-btn {
+    margin-top: 32px;
+    background-color: #009661;
+    color: #FFFFFF;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* Modals */
+.modal-overlay, .modal-overlay-alt {
+    background: rgba(37, 37, 37, 0.75);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: white;
+    max-width: 750px;
+    padding: 170px 0; /* Убрал лишний боковой padding, чтобы container внутри или сам box не сжимались */
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid #e1e8ed;
+    text-align: center;
+}
+
+.modal-title {
+    font-family: "Manrope";
+    font-weight: 400;
+    font-size: 45px;
+    line-height: 140%;
+    color: #252525;
+}
+
+.modal-description {
+    font-family: "Manrope";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #868686;
+}
+
+.modal-btn-close {
+    background-color: #009661;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.modal-btn-text {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Footer */
+.site-footer {
+    background: #1B1B1E;
+    width: 100%;
+}
+
+.footer-divider {
+    border-width: 1px;
+    width: 100%;
+    background: #858586;
+    height: 1px;
+}
+
+.footer-main-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 60px;
+    padding-bottom: 36px;
+}
+
+.footer-logo {
+    font-family: "IBM Plex Sans";
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 130%;
+    letter-spacing: 0.25em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.footer-description {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    opacity: 0.6;
+    color: #FFFFFF;
+}
+
+.footer-nav-title {
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.footer-nav-title--hidden {
+    color: #141416; /* Скрыто за счет цвета как в оригинале */
+}
+
+.footer-nav-link {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    opacity: 0.6;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.footer-legal-bar {
+    border-top: 2px solid #858586;
+    width: 100%;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-copyright {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    opacity: 0.6;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.social-icon {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* Utility */
+.hidden {
+    display: none !important;
+}

@@ -1,0 +1,189 @@
+/* Базовые настройки */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0 auto;
+    overflow-x: hidden; /* Исправлено для корректной работы */
+}
+
+.container {
+    width: 100%;
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+/* Шрифты */
+.ibm-plex-sans-uniquifier {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.manrope-uniquifier {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* Шапка аккаунта */
+.account-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 88px; /* Добавлено для выравнивания */
+}
+
+.brand-name {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #252525;
+}
+
+.header-select {
+    border: 0;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #252525;
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+}
+
+.external-link-btn {
+    width: 203px;
+    height: 56px;
+    border-radius: 4px;
+    padding: 16px 32px;
+    gap: 10px;
+    background: #009661;
+    cursor: pointer;
+    border: 0;
+}
+
+.btn-text {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: right;
+    text-transform: uppercase;
+    color: #ffffff;    
+}
+
+/* Заголовок страницы */
+.dashboard-title {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #252525;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Навигация */
+.account-nav {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0; /* Визуальное разделение */
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 15px; /* Для корректного отображения border при ховере */
+    transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+    border-bottom: 3px solid #009661;
+    padding-bottom: 12px;
+}
+
+.nav-link {
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #252525;
+    text-decoration: none;
+}
+
+.notification-badge {
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #009661;
+}
+
+.nav-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Статистика и Основной контент */
+.dashboard-main {
+    padding-top: 40px;
+}
+
+.stats-counter {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 30px;
+}
+
+.stats-label {
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #252525;  
+    margin: 0; 
+    margin-right: 10px; 
+}
+
+.stats-value {
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #009661;    
+    margin: 0;
+}
+
+/* Поиск */
+.search-wrapper {
+    margin-top: 20px;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    border: 1px solid #d1d1d1;
+    border-radius: 4px;
+    font-family: "Manrope", sans-serif;
+    font-size: 14px;
+}

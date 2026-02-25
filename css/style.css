@@ -1,0 +1,466 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0 auto;
+    overflow-x: hidden; /* Исправил overflow: x на корректный синтаксис */
+}
+
+.container {
+    width: 100%;
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+/* Шрифты */
+.ibm-plex-sans-uniquifier {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.manrope-uniquifier {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+}
+
+/* Шапка */
+.hero-wrapper {
+    background: #141416;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    align-items: center;
+    height: 88px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 60px;
+}
+
+.nav-link {
+    font-family: Manrope;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #858586;
+    text-decoration: none;
+}
+
+.auth-button {
+    width: 116px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: #1B1B1E;
+    border: 0;
+    cursor: pointer;
+}
+
+.auth-button-text {
+    font-family: Manrope;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+/* Промо-секция */
+.hero-promo {
+    background: url(../img/backround-tractor.jpg);
+    width: 100%;
+    background-size: cover;
+    height: 850px;
+}
+
+.promo-inner {
+    padding-top: 157px;
+}
+
+.promo-badge {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    opacity: 0.6;
+    color: #FFFFFF;
+}
+
+.promo-title {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+/* Общие стили заголовков секций */
+.section-subtitle {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: center;
+    color: #858586;
+    margin: 0;
+    padding-top: 90px;
+}
+
+.section-title {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 150%;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/* О компании / Карточки категорий */
+.company-about {
+    background: #141416;
+    width: 100%;
+    height: 100%;
+}
+
+.category-grid {
+    display: flex;
+    gap: 20px;
+    padding-top: 90px;
+    padding-bottom: 180px;
+}
+
+.category-card {
+    width: 289px;
+    height: 410px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-20px);
+}
+
+.category-card--commercial { background: url(../img/novo-card-1.png); }
+.category-card--agri { background: url(../img/novo-card-2.png); }
+.category-card--construction { background: url(../img/novo-card-3.png); }
+.category-card--warehouse { background: url(../img/novo-card-4.png); }
+
+.category-name {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    color: #FFFFFF;
+    width: 170px;
+    padding: 315px 32px;
+}
+
+/* Преимущества */
+.benefits-facts {
+    background: #1B1B1E;
+    width: 100%;
+    height: 639px;
+}
+
+.benefits-list {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 90px;
+}
+
+.benefit-item {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.benefits-visual {
+    position: relative;
+    left: -100px;
+    bottom: 50px;
+}
+
+/* Тарифы */
+.pricing-plans {
+    background: #141416;
+    width: 100%;
+}
+
+.pricing-plans .section-subtitle {
+    padding-top: 180px;
+}
+
+.plans-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan-card {
+    width: 289px;
+    height: 368px;
+    transition: all 0.3s ease;
+}
+
+.plan-card:hover {
+    background: #1B1B1E;
+}
+
+.plan-card-body {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.plan-name {
+    font-family: Manrope;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.plan-price-main {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.currency-symbol, .price-period {
+    font-family: Manrope;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    color: #676769;
+}
+
+.plan-limit {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    color: #009661;
+}
+
+.plan-action-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 999px;
+    border: 2px solid #009661;
+    background: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.plan-action-btn:hover {
+    background: #009661;
+}
+
+.btn-arrow {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 30px;
+    color: #FFFFFF;
+    position: relative;
+    left: 0px; /* Скорректировано для центра */
+}
+
+/* Баннер индивидуальных условий */
+.custom-offer-banner {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 230px;
+    padding-top: 171px;
+}
+
+.banner-inner {
+    background: #1B1B1E;
+    display: flex;
+    width: 703px;
+    height: 301px;
+    border-radius: 8px;
+    align-items: center;
+    gap: 61px;
+}
+
+.banner-title {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.banner-desc {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #858586;
+}
+
+.banner-button {
+    border-radius: 8px;
+    padding: 16px 26px;
+    background: #009661;
+    border: 0;
+    cursor: pointer;
+}
+
+.banner-button-text {
+    font-family: Manrope;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+/* Как начать продавать */
+.onboarding-steps {
+    background: #1B1B1E;
+    width: 100%;
+}
+
+.onboarding-title {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 150%;
+    color: #FFFFFF;
+    padding-top: 120px;
+}
+
+.step-card {
+    display: flex;
+    align-items: center;
+    gap: 123px;
+    padding-top: 80px;
+}
+
+.step-card--second { justify-content: flex-start; }
+.step-card--third { justify-content: flex-end; }
+
+.step-number {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #858586;
+}
+
+.step-desc {
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.onboarding-cta-wrapper {
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+.cta-button {
+    width: 233px;
+    height: 64px;
+    border-radius: 8px;
+    background-color: #009661;
+    cursor: pointer;
+    border: 0;
+}
+
+.cta-button-text {
+    font-family: Manrope;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+/* Футер */
+.main-footer {
+    background: #1B1B1E;
+    width: 100%;
+}
+
+.footer-divider {
+    width: 100%;
+    background: #858586;
+    height: 1px;
+}
+
+.footer-widgets {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 36px;
+}
+
+.footer-logo-text {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    letter-spacing: 0.25em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.footer-about-text {
+    font-family: Manrope;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    opacity: 0.6;
+    color: #FFFFFF;
+}
+
+.footer-widget-title {
+    font-family: Manrope;
+    font-weight: 500;
+    font-size: 14px;
+    opacity: 0.6;
+    color: #FFFFFF;
+}
+
+.footer-link-item {
+    font-family: Manrope;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-bottom {
+    border: 2px solid #858586;
+    width: 100%;
+    height: 56px;
+}
+
+.copyright-text {
+    font-family: Manrope;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    opacity: 0.6;
+    color: #FFFFFF;
+    text-align: center;
+}

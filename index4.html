@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style4.css">
+    <title>Настройки профиля | Novo Seller</title>
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h2 class="brand-logo">NOVO SELLER</h2>
+            <select id="language-select" name="language" class="header-select">
+                <option value="moscow" class="select-option-hint">Язык</option>
+                <option value="russian">Русский</option>
+                <option value="english">English</option>
+                <option value="ukranian">Український</option>
+            </select>
+            <select id="currency-select" name="currency" class="header-select">
+                <option value="moscow" class="select-option-hint">Валюта</option>
+                <option value="russian">RUB ₽</option>
+                <option value="english">GBP £</option>
+                <option value="ukranian">ISO ₴</option>
+            </select>
+            <button class="nav-redirect-btn">
+                <span class="nav-redirect-btn-text">Перейти на NOVO</span>
+            </button>
+        </header>
+        <h2 class="page-title">Мои объявления</h2>
+        <nav class="dashboard-nav">
+            <div class="nav-item"><a href="/ad.html" class="nav-link">Мои объявления</a></div>
+            <div class="nav-item"><a href="#" class="nav-link">Сообщения</a><span class="nav-badge">(4 новых)</span></div>
+            <div class="nav-item"><a href="/subscription.html" class="nav-link">Управление подпиской</a></div>
+            <div class="nav-item"><img src="/img/settings-1.svg" class="nav-icon-settings" alt="settings"><a href="/settings.html" class="nav-link">Настройки профиля</a></div>
+        </nav>
+    </div>
+
+    <div class="modal-overlay hidden">
+        <div class="modal-box">
+            <img src="/img/success-1.svg" class="modal-icon-success" alt="success">
+            <h2 class="modal-title">Подтвердите смену пароля</h2>
+            <p class="modal-description">На ваш новый E-mail адрес была отправлена<br> ссылка для подтверждения смены пароля</p>
+            <button class="modal-btn-close">
+                <span class="modal-btn-text">Назад к настройкам</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="modal-overlay-alt hidden">
+        <div class="modal-box">
+            <img src="/img/success-1.svg" class="modal-icon-success" alt="success">
+            <h2 class="modal-title">Подтвердите ваш новый E-mail адрес</h2>
+            <p class="modal-description">На ваш новый E-mail адрес была отправлена<br> ссылка для подтверждения смены почты</p>
+            <button class="modal-btn-close" id="btn-close-trigger">
+                <span class="modal-btn-text">Назад к настройкам</span>
+            </button>
+        </div>
+    </div>
+
+    <section class="settings-section">
+        <div class="container">
+            <h2 class="settings-main-title">Профиль OTP Leasing</h2>
+            <p class="settings-logout-link">Выйти из аккаунта</p>
+            
+            <div class="accordion-group">
+                <div class="accordion-item item-account">
+                    <div class="accordion-header">
+                        <p class="accordion-title">Настройки акаунта</p>
+                        <img src="/img/accordion-img.svg" class="accordion-arrow" alt="arrow">
+                    </div>
+                    <div class="accordion-body hidden">
+                        <div class="accordion-separator"></div>
+                        <div class="accordion-inner-content">
+                             <h2 class="info-label">Ваш E-mail адрес:</h2>
+                             <p class="info-value">email@gmail.com</p>
+                             <div class="form-grid">
+                                <div class="form-field">
+                                    <span class="field-caption">Изменить E-mail адрес</span>
+                                    <h2 class="field-title">Введите новый E-mail адрес</h2>
+                                    <input type="email" class="form-input-text" placeholder="google@gmail.com">
+                                    <div class="form-action-area">
+                                        <button class="form-submit-btn">
+                                            <span class="form-submit-btn-text">Сохранить</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="form-field">
+                                    <span class="field-caption">Изменить пароль</span>
+                                    <h2 class="field-title">Введите новый пароль</h2>
+                                    <input type="password" class="form-input-text">
+                                    <div class="form-action-area">
+                                        <button class="form-submit-btn">
+                                            <span class="form-submit-btn-text">Сохранить</span>
+                                        </button>
+                                        <h2 class="field-recovery-link">Забыли пароль?</h2>
+                                    </div>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item item-contacts">
+                    <div class="accordion-header">
+                        <p class="accordion-title">Изменить контактную информацию</p>
+                        <img src="/img/accordion-img.svg" class="accordion-arrow" alt="arrow">
+                    </div>
+                    <div class="accordion-body hidden">
+                        <div class="accordion-separator"></div>
+                        <div class="accordion-inner-content">
+                             <h2 class="accordion-description-text">Тут вы можете поменять информацию про компанию,<br> которую видят ваши клиенты </h2>
+                             <div class="form-row">
+                                <div class="form-field">
+                                    <h2 class="field-title">Название компании</h2>
+                                    <input type="text" class="form-input-text" placeholder="Тарас">
+                                </div>
+                                <div class="form-field">
+                                    <h2 class="field-title">Страна</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                             </div>
+                             <div class="form-row">
+                                <div class="form-field">
+                                    <h2 class="field-title">Город</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                                <div class="form-field">
+                                    <h2 class="field-title">Адрес</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                             </div>
+                             <div class="form-row">
+                                <div class="form-field">
+                                    <h2 class="field-title">Почтовій индекс</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                                <div class="form-field">
+                                    <h2 class="field-title">Мобыльный телефон</h2>
+                                    <input type="tel" class="form-input-text">
+                                </div>
+                             </div>
+                             <div class="form-row">
+                                <div class="form-field">
+                                    <h2 class="field-title">Веб-Сайт</h2>
+                                    <input type="url" class="form-input-text">
+                                </div>
+                                <div class="form-field">
+                                    <h2 class="field-title">Время работы</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                             </div>
+                             <h2 class="field-caption">Контактное лицо</h2>
+                             <div class="form-row">
+                                <div class="form-field">
+                                    <h2 class="field-title">Имя и Фамилия</h2>
+                                    <input type="text" class="form-input-text">
+                                </div>
+                                <div class="form-field">
+                                    <h2 class="field-title">Телефон</h2>
+                                    <input type="tel" class="form-input-text">
+                                </div>
+                             </div>
+                             <div class="form-action-area">
+                                <button class="form-submit-btn">
+                                    <span class="form-submit-btn-text">Сохранить изменения</span>
+                                </button>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item item-company">
+                    <div class="accordion-header">
+                        <p class="accordion-title">Изменить информацию о компании</p>
+                        <img src="/img/accordion-img.svg" class="accordion-arrow" alt="arrow">
+                    </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-divider"></div>
+        <div class="container">
+            <div class="footer-main-grid">
+                <div class="footer-brand-info">
+                    <h2 class="footer-logo">NOVO</h2>
+                    <p class="footer-description">Маркетплейс коммерчиского транспорта<br> и тяжелой техники</p>
+                </div>
+                <div class="footer-nav-col">
+                    <h2 class="footer-nav-title">Покупателю</h2>
+                    <p class="footer-nav-link">Служба поддержки</p>
+                </div>
+                <div class="footer-nav-col">
+                    <h2 class="footer-nav-title footer-nav-title--hidden">Info</h2>
+                    <p class="footer-nav-link">Служба поддержки</p>
+                </div>
+                <div class="footer-nav-col">
+                    <h2 class="footer-nav-title">Следите за нами</h2>
+                    <img src="/img/facebook-logo.svg" class="social-icon" alt="facebook">
+                    <img src="/img/instagram 1.svg" class="social-icon" alt="instagram">
+                    <img src="/img/youtube.svg" class="social-icon" alt="youtube">
+                </div>
+            </div>
+            <div class="footer-legal-bar">
+                <h2 class="footer-copyright">© 2019–2020 Группа компаний «NOVO»</h2>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js"></script>
+</body>
+</html>

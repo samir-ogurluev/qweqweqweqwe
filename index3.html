@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style3.css">
+    <title>Карточка товара | Novo Seller</title>
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h2 class="brand-logo">NOVO SELLER</h2>
+            <select id="language-select" name="language" class="form-select">
+                <option value="default" class="select-hint">Язык</option>
+                <option value="russian">Русский</option>
+                <option value="english">English</option>
+                <option value="ukranian">Український</option>
+            </select>
+            <select id="currency-select" name="currency" class="form-select">
+                <option value="default" class="select-hint">Валюта</option>
+                <option value="rub">RUB ₽</option>
+                <option value="gbp">GBP £</option>
+                <option value="uah">UAH ₴</option>
+            </select>
+            <button class="nav-redirect-btn">
+                <span class="btn-label">Перейти на NOVO</span>
+            </button>
+        </header>
+
+        <h2 class="page-main-title">Мои объявления</h2>
+
+        <nav class="dashboard-nav">
+            <div class="nav-item"><a href="/index1.html" class="nav-link">Мои объявления</a></div>
+            <div class="nav-item">
+                <a href="#" class="nav-link">Сообщения</a>
+                <span class="status-badge status-badge--new">(4 новых)</span>
+            </div>
+            <div class="nav-item"><a href="/index3.html" class="nav-link">Управление подпиской</a></div>
+            <div class="nav-item">
+                <img src="/img/tot.svg" class="icon-settings" alt="settings">
+                <a href="#" class="nav-link">Настройки профиля</a>
+            </div>
+        </nav>
+    </div>
+
+    <section class="ad-details">
+        <div class="container">
+            <div class="control-panel">
+                <div class="back-navigation">
+                    <img src="/img/strelka.svg" class="icon-back" alt="back">
+                    <span class="back-link-text">Назад</span>
+                </div>
+                <div class="action-group">
+                    <button class="action-btn action-btn--edit">
+                        <span class="action-btn-text">Редактировать объявление</span>
+                    </button>
+                    <button class="action-btn action-btn--delete">
+                        <span class="action-btn-text">Удалить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-showcase">
+                <div class="gallery-block">
+                    <img src="/img/red-car1.png" class="gallery-main-img" alt="Main photo">
+                    <div class="gallery-thumbs">
+                        <img src="/img/red-car2.png" class="thumb-img" alt="thumb">
+                        <img src="/img/red-car3.png" class="thumb-img" alt="thumb">
+                        <img src="/img/red-car4.png" class="thumb-img" alt="thumb">
+                        <img src="/img/red-car5.png" class="thumb-img" alt="thumb">
+                    </div>
+                </div>
+                <div class="product-summary">
+                    <h2 class="product-name">Nissan Eco T 100 Paardenvervoer<br> / BJ: 1995 ledig gewicht</h2>
+                    <p class="product-category">Закрытые грузовые автомобили</p>
+                    <div class="content-divider"></div>
+                    <div class="key-specs">
+                        <div class="spec-item">
+                            <h2 class="spec-label">Год выпуска</h2>
+                            <p class="spec-value">1996 год</p>
+                        </div>
+                        <div class="spec-item">
+                            <h2 class="spec-label">Пробег</h2>
+                            <p class="spec-value">360 000 km</p>
+                        </div>
+                        <div class="spec-item">
+                            <h2 class="spec-label">Цена</h2>
+                            <p class="spec-value">3 100 €</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-heading">Обзор транспортного средства</h2>
+            <div class="attributes-grid">
+                <div class="attribute-row attribute-row--odd">
+                    <span class="attr-name">Категория</span>
+                    <span class="attr-value">Грузовики</span>
+                </div>
+                <div class="attribute-row attribute-row--even">
+                    <span class="attr-name">Марка</span>
+                    <span class="attr-value">Nissan</span>
+                </div>
+                <div class="attribute-row attribute-row--odd">
+                    <span class="attr-name">Модель</span>
+                    <span class="attr-value">Eco T 100 Paardenvervoer/BJ 1995</span>
+                </div>
+                <div class="attribute-row attribute-row--even">
+                    <span class="attr-name">Год (начиная с)</span>
+                    <span class="attr-value">1996</span>
+                </div>
+                <div class="attribute-row attribute-row--odd">
+                    <span class="attr-name">Пробег</span>
+                    <span class="attr-value">225 650km</span>
+                </div>
+                <div class="attribute-row attribute-row--even">
+                    <span class="attr-name">Страна</span>
+                    <p class="attr-value">Ukraine</p>
+                </div>
+                <div class="attribute-row attribute-row--odd">
+                    <span class="attr-name">Вес</span>
+                    <p class="attr-value">15 000kg</p>
+                </div>
+            </div>
+
+            <div class="text-description">
+                <h2 class="desc-title-large">Описание</h2>
+                <h2 class="desc-subtitle">Быстроразъёмное соединение</h2>
+                <span class="desc-body">А также диаграммы связей являются только методом политического участия и ограничены исключительно образом мышления...</span>
+                <h2 class="desc-subtitle">Ну и еще пример текста</h2>
+                <p class="desc-body">Предварительные выводы неутешительны: перспективное планирование в значительной степени обусловливает важность укрепления моральных ценностей.</p>
+                <h2 class="expand-trigger">Показать больше</h2>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-top-border"></div>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-info">
+                    <h2 class="footer-brand">NOVO</h2>
+                    <p class="footer-slogan">Маркетплейс коммерческого транспорта<br> и тяжелой техники</p>
+                </div>
+                <div class="footer-nav-group">
+                    <h2 class="footer-heading">Покупателю</h2>
+                    <p class="footer-link-text">Служба поддержки</p>
+                </div>
+                <div class="footer-nav-group">
+                    <h2 class="footer-heading">Информация</h2>
+                    <p class="footer-link-text">Служба поддержки</p>
+                </div>
+                <div class="footer-socials">
+                    <h2 class="footer-heading">Следите за нами</h2>
+                    <img src="/img/facebook-logo.svg" class="social-icon" alt="facebook">
+                    <img src="/img/instagram 1.svg" class="social-icon" alt="instagram">
+                    <img src="/img/youtube.svg" class="social-icon" alt="youtube">
+                </div>
+            </div>
+            <div class="footer-bottom-bar">
+                <h2 class="copyright-notice">© 2019–2020 Группа компаний «NOVO»</h2>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
